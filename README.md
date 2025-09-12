@@ -1,4 +1,4 @@
-##  <img width="1500" height="1225" alt="image" src="https://github.com/user-attachments/assets/a296ab4c-63e5-448c-a7a1-a477c648e27d" />
+##  <img width="15" height="25" alt="image" src="https://github.com/user-attachments/assets/a296ab4c-63e5-448c-a7a1-a477c648e27d" />
 Hi  👋, I am Muluken
 
 <!--
